@@ -1,0 +1,3 @@
+scenario,records,clusters,silhouette_score,davies_bouldin_index,calinski_harabasz_score
+Including potential outliers,16183,3,0.70809045245762,0.5572267077729394,18682.79128788066
+Excluding potential outliers,14043,3,0.6849173826569969,0.5574760449081658,24647.013389158896
