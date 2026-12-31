@@ -1,3 +1,8 @@
+
+NYC Yellow Taxi K-Means Clustering Application
+
+K-Means Python Application-NXU module 4
+
 1. Project Overview
 
 This project develops a Python application that uses the K-Means clustering algorithm to analyse NYC Yellow Taxi trip records.
